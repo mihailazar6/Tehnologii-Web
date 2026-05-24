@@ -1,0 +1,19 @@
+{
+    "labels.itemsPerPage": "Intrari pe pagina",
+    "labels.paginationLabelNormal": "{from}-{to} din {count}",
+    "labels.paginationLabelOverflow": "{from}-{to} din mai mult de {to}",
+    "labels.yes": "Da",
+    "labels.no": "Nu",
+    "labels.actions": "Actiuni",
+    "labels.addUser": "Adauga utilizator",
+    "labels.addUserFile": "Adauga fisier",
+    "labels.edit": "Modifica",
+    "labels.delete": "Sterge",
+    "labels.addPreDesignedCap": "Adauga toca predefinita",
+    "labels.editPreDesignedCap": "Modifica toca predefinita",
+    "labels.addCapTemplate": "Adauga sablon toca",
+    "labels.editCapTemplate": "Modifica sablon toca",
+    "labels.confirmDeleteTitle": "Confirma stergerea",
+    "labels.confirmDeletePreDesignedCap": "Esti sigur ca vrei sa stergi \"{name}\"? Aceasta actiune nu poate fi anulata.",
+    "labels.confirmDeleteCapTemplate": "Esti sigur ca vrei sa stergi sablonul \"{name}\"? Aceasta actiune nu poate fi anulata."
+}

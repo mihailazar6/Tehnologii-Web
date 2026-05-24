@@ -1,0 +1,19 @@
+{
+    "labels.itemsPerPage": "Items per page",
+    "labels.paginationLabelNormal": "{from}-{to} of {count}",
+    "labels.paginationLabelOverflow": "{from}-{to} of more than {to}",
+    "labels.yes": "Yes",
+    "labels.no": "No",
+    "labels.actions": "Actions",
+    "labels.addUser": "Add user",
+    "labels.addUserFile": "Add file",
+    "labels.edit": "Edit",
+    "labels.delete": "Delete",
+    "labels.addPreDesignedCap": "Add pre-designed cap",
+    "labels.editPreDesignedCap": "Edit pre-designed cap",
+    "labels.addCapTemplate": "Add cap template",
+    "labels.editCapTemplate": "Edit cap template",
+    "labels.confirmDeleteTitle": "Confirm deletion",
+    "labels.confirmDeletePreDesignedCap": "Are you sure you want to delete \"{name}\"? This action cannot be undone.",
+    "labels.confirmDeleteCapTemplate": "Are you sure you want to delete the template \"{name}\"? This action cannot be undone."
+}
